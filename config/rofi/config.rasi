@@ -1,0 +1,18 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    font: "Fira Code Bold 14";
+
+    opacity: 95;
+
+    lines: 10;
+    columns: 1;
+    line-margin: 3;
+    element-margin: 2;
+
+    scrollbar: false;
+    cycle: true;
+    hide-scrollbar: true;
+    enable-history: true;
+    click-to-exit: false;
+}

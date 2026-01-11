@@ -1,0 +1,8 @@
+window:
+  padding:
+    x: 8
+    y: 8
+font:
+  normal:
+    family: "Fira Mono"
+  size: 13.0

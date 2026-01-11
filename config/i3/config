@@ -1,0 +1,22 @@
+# Gaps
+gaps inner 8
+gaps outer 8
+
+# Window borders
+new_window pixel 2
+new_float pixel 2
+
+# Workspaces
+set $ws1 1
+set $ws2 2
+set $ws3 3:Web
+set $ws4 4
+set $ws5 5
+
+# Floating rules
+for_window [class="Pavucontrol"] floating enable
+for_window [class="Lxappearance"] floating enable
+for_window [title="Settings"] floating enable
+
+# Bar font (Fira Code Bold)
+font pango:Fira Code Bold 16
